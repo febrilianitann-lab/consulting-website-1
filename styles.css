@@ -1,5 +1,5 @@
 :root { --accent: #9a5b24; }
 html { scroll-behavior: smooth; }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
-body{margin:0}
-a{color:#1f2e45}a:hover{color:#0f1a2b}
+body{margin:0;background:#0e1520}
+a{color:#ece8e1}a:hover{color:#ffffff}
